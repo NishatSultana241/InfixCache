@@ -45,31 +45,78 @@ prefill, scheduling, memory management and eviction. It is turned on with enviro
 
 | Path | Contents |
 |---|---|
+| `requirements.txt` | Pinned dependencies plus this repository's `python/` (editable install) |
+| `infixcache.env` | The settings that switch InfixCache on (the paper's configuration) |
 | `python/` | SGLang with InfixCache. Core files: `sglang/srt/mem_cache/cpp_radix_tree/tree_v2*` (the DAG tree, C++, compiled at first use), `radix_cache_cpp.py`, `dag_splice.py`, `divergence.py` |
 | `benchmark/rag_divergence_pilot/DAG_SPLICE/artifact/` | **Reproducing the paper:** `README.md`, `reproduce.sh`, `check_claims.py`, environment files |
 | `benchmark/rag_divergence_pilot/DAG_SPLICE/` | Workload drivers (`proper_concurrent_eval.py`, `benchmark_eval.py`) and, under `vldb_submission/`, the experiment scripts and their result logs |
 | `benchmark/rag_divergence_pilot/vllm_with_lmcache/` | vLLM APC, LMCache CacheBlend and EPIC baseline drivers |
 | `benchmark/agentic/` | Scaled-RoPE experiment |
 
-## Quick start
+## Install and use InfixCache
 
-Requirements: Linux, an NVIDIA A100 80 GB (two for every experiment), a driver for CUDA 13.0,
-and Hugging Face access to the gated Llama models.
+You must install InfixCache before using it: it is a modified SGLang, so it replaces any
+`sglang` already in the environment. Use a fresh environment.
 
-**Docker** (the reference layout under `/workspace`):
+**Requirements:** Linux, an NVIDIA GPU (tested on A100 80 GB), a driver for CUDA 13.0, the CUDA 13.0
+toolkit (`nvcc`, for FlashInfer's kernel compilation), Python 3.14, a Rust toolchain and `protoc`.
 
 ```bash
-docker build -t infixcache .                     # --build-arg WITH_BASELINES=1 adds vLLM/LMCache
-docker run --gpus all -it -v /path/to/hf_cache:/workspace/hf_cache infixcache
-cd /workspace/InfixCache/benchmark/rag_divergence_pilot/DAG_SPLICE/artifact
-bash reproduce.sh setup-data
-bash reproduce.sh smoke                          # ~5 min on one GPU: InfixCache vs RadixAttention
+git clone https://github.com/NishatSultana241/InfixCache.git && cd InfixCache
+
+# build tools: Rust (for a small PyO3 extension) and protoc
+curl -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal --default-toolchain 1.90 && source $HOME/.cargo/env
+conda create -y -n infixcache -c conda-forge python=3.14 libprotobuf && conda activate infixcache
+
+# InfixCache and its pinned dependencies
+export PYO3_USE_ABI3_FORWARD_COMPATIBILITY=1     # PyO3 does not yet list Python 3.14
+pip install -r requirements.txt
 ```
 
-**Conda:** see section 2 of the [artifact README](benchmark/rag_divergence_pilot/DAG_SPLICE/artifact/README.md).
+Check the install without a GPU. This also compiles the C++ DAG tree, which takes about a minute
+the first time:
 
-The paper's result logs are included (trimmed to the lines the analysis reads), so
-`bash reproduce.sh check` reprints every headline number without a GPU.
+```bash
+CUDA_VISIBLE_DEVICES= python -c "from sglang.srt.mem_cache.cpp_radix_tree.radix_tree import radix_tree_cpp; print('InfixCache OK')"
+```
+
+**Serve a model with InfixCache.** InfixCache is switched on by the settings in `infixcache.env`,
+which are the exact settings of the paper's runs. Without them the server behaves like stock SGLang.
+
+```bash
+export PATH=/usr/local/cuda-13.0/bin:$PATH CUDA_HOME=/usr/local/cuda-13.0
+set -a; source infixcache.env; set +a
+python -m sglang.launch_server --model-path meta-llama/Meta-Llama-3-8B-Instruct --port 30000
+```
+
+Then send requests as to any SGLang server (`/generate` or the OpenAI-compatible API). Shared
+passages are found and reused automatically, wherever they sit in the prompt. The engine
+detects where the question is. A client that knows it can send the token offset right after the
+question, which is more reliable when every request shares one instruction:
+
+```json
+{"text": "...", "sampling_params": {"max_new_tokens": 64, "custom_params": {"question_end": 412}}}
+```
+
+The same install also works with a Docker image (the `Dockerfile` in this repository).
+
+## Reproduce the paper (artifact)
+
+Reproducing the paper's results is separate from using InfixCache. It needs extra environments
+for the baselines (vLLM APC, LMCache CacheBlend, EPIC), the models and datasets, and two A100 80 GB
+GPUs. Everything is in
+**[`benchmark/rag_divergence_pilot/DAG_SPLICE/artifact/`](benchmark/rag_divergence_pilot/DAG_SPLICE/artifact/README.md)**:
+its README maps each paper claim to a command, a runtime and an output file. In short:
+
+```bash
+cd benchmark/rag_divergence_pilot/DAG_SPLICE/artifact
+bash reproduce.sh check          # no GPU: reprints every headline number from the included result logs
+bash reproduce.sh setup-data     # models and datasets
+bash reproduce.sh smoke          # ~5 min on one GPU: InfixCache vs RadixAttention
+bash reproduce.sh eval           # one subcommand per claim: eval, ablation, repair-cost, serving, followup, rope
+```
+
+The paper's result logs are included, trimmed to the lines the analysis reads.
 
 ## License
 

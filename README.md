@@ -89,14 +89,22 @@ set -a; source infixcache.env; set +a
 python -m sglang.launch_server --model-path meta-llama/Meta-Llama-3-8B-Instruct --port 30000
 ```
 
-Then send requests as to any SGLang server (`/generate` or the OpenAI-compatible API). Shared
-passages are found and reused automatically, wherever they sit in the prompt. The engine
-detects where the question is. A client that knows it can send the token offset right after the
-question, which is more reliable when every request shares one instruction:
+Then send requests as to any SGLang server. Shared passages are found automatically, wherever
+they sit in the prompt.
+
+**Send the question's position to get the speedup.** InfixCache keeps reused passages that come
+*before* the question and recomputes those after it. Tell it where the question ends with
+`custom_params.question_end`, the token offset right after the question. In the usual layout,
+where the question is last, pass the prompt's length in tokens:
 
 ```json
 {"text": "...", "sampling_params": {"max_new_tokens": 64, "custom_params": {"question_end": 412}}}
 ```
+
+Without `question_end` the engine guesses the position from the cache. When new text (for example
+an uncached passage) comes before a reused passage, it guesses "question first" and recomputes the
+passage. The answer is still correct, but nothing is saved. In our server test, the same 172-token
+passage was kept in full with `question_end` and recomputed in full without it.
 
 The same install also works with a Docker image (the `Dockerfile` in this repository).
 

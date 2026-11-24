@@ -106,8 +106,10 @@ def c1_c2():
             gaps.append(n / f)
     if gaps:
         print(f"    question-after, no repair / full F1, per model: {rng(gaps, 2)}")
-    # 20 model-task pairs: overall metric, best vs each alternative
+    # 20 model-task pairs: overall metric, best vs each alternative, compared at
+    # the 3 decimals the paper's tables print (an equal rounded value is a tie)
     wins = {a: 0 for a in ("fixed_eq", "score", "random", "swap")}
+    ties = {a: 0 for a in wins}
     pairs = 0
     for m in ABL_MODELS:
         for ds in ("musique", "trec", "qmsum", "wmt16"):
@@ -117,10 +119,14 @@ def c1_c2():
             pairs += 1
             for a in wins:
                 v, _ = abl_cell(m, ds, a, lambda r: True)
-                if v is not None and b > v:
+                if v is None:
+                    continue
+                if round(b, 3) > round(v, 3):
                     wins[a] += 1
-    print(f"    overall metric, position beats alternative in N of {pairs} model-task pairs: {wins}"
-          "   (paper: fixed 15, drift 16, random 16, reversed 18 of 20)")
+                elif round(b, 3) == round(v, 3):
+                    ties[a] += 1
+    print(f"    overall metric, position beats alternative in N of {pairs} model-task pairs: {wins}, "
+          f"ties {ties}   (paper: fixed 15, drift 16, random 16, reversed 18 of 20)")
     print("    note: the score field is named f1 for every task; it holds accuracy (trec), "
           "ROUGE-L (qmsum), chrF (wmt16)")
 
@@ -138,7 +144,7 @@ def c3_c4():
     data = g.load_all()
     if not data:
         head("C3/C4", "", "evaluation/after_stable"); print("    MISSING  (reproduce.sh eval)"); return
-    head("C3", "up to 5.1x more cached tokens/request than RadixAttention (MuSiQue 4.8-5.1x; QMSum 2.6-3.5x; "
+    head("C3", "4 tasks, 3 models: up to 5.1x more cached tokens/request than RadixAttention (MuSiQue 4.8-5.1x; QMSum 2.6-3.5x; "
          "WMT16 3.4-4.2x; TREC +19-25%)", "evaluation/after_stable (run_eval_after.sh), Figure 5")
     for ds in g.DATASETS:
         r_base, r_vllm, tok = [], [], []
@@ -154,19 +160,26 @@ def c3_c4():
                 tok.append(b[i])
         print(f"    {ds:8s} InfixCache tokens/req {rng(tok, 0):>10s}   x Radix {rng(r_base):>10s}   "
               f"x vLLM-APC {rng(r_vllm):>10s}   (all models, all C)")
-    head("C4", "peak concurrency (C=64): TTFT 1.7-2.7x vs Radix, 1.6-2.6x vs vLLM-APC; "
-         "E2E 1.2-1.8x and 1.1-1.8x", "evaluation/after_stable, Figures 6-7, Table S-speedup")
-    i = g.CONCS.index(64)
+    head("C4", "C=8-64: TTFT 1.7-2.7x vs Radix, 1.6-2.6x vs vLLM-APC; "
+         "E2E 1.2-1.8x and 1.1-1.8x (excl. saturated Qwen2.5-32B QMSum at C=64)", "evaluation/after_stable, Figures 6-7, Table S-speedup")
     for key in ("ttft", "e2e"):
         for base in ("base", "vllm_pc"):
-            per = []
+            per, c64 = [], []
             for m in g.MODELS:
                 for ds in ("musique", "qmsum", "wmt16"):
-                    if (m, ds, "best") in data and (m, ds, base) in data:
-                        r = data[(m, ds, base)][key][i] / data[(m, ds, "best")][key][i]
+                    if (m, ds, "best") not in data or (m, ds, base) not in data:
+                        continue
+                    rs = [data[(m, ds, base)][key][i] / data[(m, ds, "best")][key][i] for i in range(len(g.CONCS))]
+                    print(f"      {key:4s} {base:8s} {g.MODEL_DISPLAY[m]:12s} {ds:8s} "
+                          + " ".join(f"C{c}={r:.2f}x" for c, r in zip(g.CONCS, rs)))
+                    for c, r in zip(g.CONCS, rs):
+                        if m == "Qwen2.5-32B-Instruct" and ds == "qmsum" and c == 64:
+                            continue  # KV pool saturated; discussed separately in section 6.3
                         per.append(r)
-                        print(f"      {key:4s} {base:8s} {g.MODEL_DISPLAY[m]:12s} {ds:8s} {r:5.2f}x")
-            print(f"    {key.upper()} speedup over {base} at C=64 (MuSiQue, QMSum, WMT16): {rng(per)}")
+                        if c == 64:
+                            c64.append(r)
+            print(f"    {key.upper()} speedup over {base}, MuSiQue/QMSum/WMT16, excl. Qwen2.5-32B QMSum C=64: "
+                  f"C=8-64 {rng(per)}   (C=64 only: {rng(c64)})")
     missing = [p for p in glob.glob(f"{EV}/after_stable/*/*/s*/c*/*.log")
                if not p.endswith(".queue") and pilot(p) is None]
     if missing:
@@ -195,7 +208,7 @@ def c5():
 
 # --------------------------------------------------------------- C6
 def c6():
-    head("C6", "live serving at 16 req/s: mean TTFT 1.25-5.46x lower than RadixAttention",
+    head("C6", "live serving at 16 req/s: mean TTFT 1.6-5.5x lower than RadixAttention (Llama-3-8B, Qwen3-8B)",
          "evaluation/serving_after (run_serving.sh), Figure 8, Table S-serving")
     h = EV / "serving_after"
     rows = []
@@ -212,11 +225,12 @@ def c6():
             b, e, v = ttft("best"), ttft("e"), ttft("vllm_pc")
             if b is None or e is None:
                 print(f"    {m} {ds}: MISSING  (reproduce.sh serving)"); continue
-            rows.append(e / b)
+            if m != "Qwen2.5-32B-Instruct":  # the paper's serving results: Llama-3-8B, Qwen3-8B
+                rows.append(e / b)
             print(f"    {m:26s} {ds:8s} TTFT ms best {b:7.0f}  radix {e:7.0f} ({e / b:.2f}x)  "
                   f"vllm_pc {v if v is None else round(v)}" + ("" if v is None else f" ({v / b:.2f}x)"))
     if rows:
-        print(f"    speedup over RadixAttention at 16 req/s: {rng(rows)}")
+        print(f"    speedup over RadixAttention at 16 req/s, Llama-3-8B and Qwen3-8B: {rng(rows)}")
 
 
 # --------------------------------------------------------------- C7

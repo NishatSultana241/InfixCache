@@ -1,0 +1,15 @@
+18:43:45 start Meta-Llama-3-8B-Instruct s4 chash_own try 1
+18:45:38 end Meta-Llama-3-8B-Instruct s4 chash_own 1
+18:45:38 start Meta-Llama-3-8B-Instruct s7 chash_own try 1
+18:47:31 end Meta-Llama-3-8B-Instruct s7 chash_own 1
+18:47:32 start Qwen2.5-14B-Instruct s1 chash_own try 1
+18:50:21 end Qwen2.5-14B-Instruct s1 chash_own 1
+18:50:21 start Qwen2.5-14B-Instruct s2 chash_own try 1
+18:53:11 end Qwen2.5-14B-Instruct s2 chash_own 1
+18:53:11 start Mistral-7B-Instruct-v0.3 s0 chash_own try 1
+18:54:55 end Mistral-7B-Instruct-v0.3 s0 chash_own 1
+18:54:56 start Mistral-7B-Instruct-v0.3 s1 chash_own try 1
+18:56:37 end Mistral-7B-Instruct-v0.3 s1 chash_own 1
+18:56:37 start Mistral-7B-Instruct-v0.3 s2 chash_own try 1
+18:58:23 end Mistral-7B-Instruct-v0.3 s2 chash_own 1
+CHASH_OWN_DONE

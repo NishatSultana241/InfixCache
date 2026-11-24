@@ -1,0 +1,67 @@
+19:29:12 start Mistral-7B-Instruct-v0.3 s0 best_chash try 1
+19:29:12 start Mistral-7B-Instruct-v0.3 s0 best try 1
+19:30:51 end Mistral-7B-Instruct-v0.3 s0 best 1
+19:30:51 start Mistral-7B-Instruct-v0.3 s0 best_nolink try 1
+19:31:12 end Mistral-7B-Instruct-v0.3 s0 best_chash 1
+19:31:12 start Mistral-7B-Instruct-v0.3 s0 base try 1
+19:32:54 end Mistral-7B-Instruct-v0.3 s0 best_nolink 1
+19:32:54 start Mistral-7B-Instruct-v0.3 s0 full try 1
+19:33:07 end Mistral-7B-Instruct-v0.3 s0 base 1
+19:33:07 start Mistral-7B-Instruct-v0.3 s1 best try 1
+19:34:46 end Mistral-7B-Instruct-v0.3 s1 best 1
+19:34:46 start Mistral-7B-Instruct-v0.3 s1 best_nolink try 1
+19:34:47 start Mistral-7B-Instruct-v0.3 s0 full try 2
+19:36:21 end Mistral-7B-Instruct-v0.3 s0 full 0
+19:36:41 start Mistral-7B-Instruct-v0.3 s1 best_chash try 1
+19:36:50 end Mistral-7B-Instruct-v0.3 s1 best_nolink 1
+19:36:50 start Mistral-7B-Instruct-v0.3 s1 full try 1
+19:38:42 end Mistral-7B-Instruct-v0.3 s1 best_chash 1
+19:38:42 start Mistral-7B-Instruct-v0.3 s1 base try 1
+19:38:48 start Mistral-7B-Instruct-v0.3 s1 full try 2
+19:40:24 end Mistral-7B-Instruct-v0.3 s1 full 0
+19:40:42 end Mistral-7B-Instruct-v0.3 s1 base 1
+19:40:42 start Mistral-7B-Instruct-v0.3 s2 best try 1
+19:40:45 start Mistral-7B-Instruct-v0.3 s2 best_chash try 1
+19:42:19 end Mistral-7B-Instruct-v0.3 s2 best 1
+19:42:19 start Mistral-7B-Instruct-v0.3 s2 best_nolink try 1
+19:42:40 end Mistral-7B-Instruct-v0.3 s2 best_chash 1
+19:42:40 start Mistral-7B-Instruct-v0.3 s2 base try 1
+19:44:25 end Mistral-7B-Instruct-v0.3 s2 best_nolink 1
+19:44:25 start Mistral-7B-Instruct-v0.3 s2 full try 1
+19:44:35 end Mistral-7B-Instruct-v0.3 s2 base 1
+19:44:35 start Qwen2.5-14B-Instruct s0 best try 1
+19:47:20 end Qwen2.5-14B-Instruct s0 best 1
+19:47:20 start Qwen2.5-14B-Instruct s0 best_nolink try 1
+19:47:47 start Mistral-7B-Instruct-v0.3 s2 full try 2
+19:50:44 end Qwen2.5-14B-Instruct s0 best_nolink 1
+19:50:44 start Qwen2.5-14B-Instruct s0 full try 1
+19:50:49 end Mistral-7B-Instruct-v0.3 s2 full 0
+19:51:09 start Qwen2.5-14B-Instruct s0 best_chash try 1
+19:54:29 end Qwen2.5-14B-Instruct s0 best_chash 1
+19:54:29 start Qwen2.5-14B-Instruct s0 base try 1
+19:54:55 start Qwen2.5-14B-Instruct s0 full try 2
+19:57:43 end Qwen2.5-14B-Instruct s0 base 1
+19:57:43 start Qwen2.5-14B-Instruct s1 best try 1
+19:58:44 end Qwen2.5-14B-Instruct s0 full 0
+19:59:05 start Qwen2.5-14B-Instruct s1 best_chash try 1
+20:00:24 end Qwen2.5-14B-Instruct s1 best 1
+20:00:24 start Qwen2.5-14B-Instruct s1 best_nolink try 1
+20:02:25 end Qwen2.5-14B-Instruct s1 best_chash 1
+20:02:25 start Qwen2.5-14B-Instruct s1 base try 1
+20:03:52 end Qwen2.5-14B-Instruct s1 best_nolink 1
+20:03:52 start Qwen2.5-14B-Instruct s1 full try 1
+20:05:41 end Qwen2.5-14B-Instruct s1 base 1
+20:05:41 start Qwen2.5-14B-Instruct s2 best try 1
+20:06:13 start Qwen2.5-14B-Instruct s1 full try 2
+20:08:14 end Qwen2.5-14B-Instruct s1 full 0
+20:08:24 end Qwen2.5-14B-Instruct s2 best 1
+20:08:24 start Qwen2.5-14B-Instruct s2 best_nolink try 1
+20:08:34 start Qwen2.5-14B-Instruct s2 best_chash try 1
+20:11:58 end Qwen2.5-14B-Instruct s2 best_nolink 1
+20:11:58 start Qwen2.5-14B-Instruct s2 full try 1
+20:12:00 end Qwen2.5-14B-Instruct s2 best_chash 1
+20:12:00 start Qwen2.5-14B-Instruct s2 base try 1
+20:15:14 end Qwen2.5-14B-Instruct s2 base 1
+20:15:29 start Qwen2.5-14B-Instruct s2 full try 2
+20:18:40 end Qwen2.5-14B-Instruct s2 full 0
+Q6_DONE

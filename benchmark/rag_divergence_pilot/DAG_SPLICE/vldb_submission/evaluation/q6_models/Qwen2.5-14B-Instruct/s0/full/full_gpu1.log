@@ -1,0 +1,127 @@
+[WORKLOAD] dataset=lb_2wikimqa requests=132 groups=22 group=6 own_distractors=2 question_first=0 paragraphs=550 shared_paragraphs=337
+Multi-thread loading shards:   0% Completed | 0/8 [00:00<?, ?it/s]Multi-thread loading shards:  12% Completed | 1/8 [00:01<00:07,  1.11s/it]Multi-thread loading shards:  25% Completed | 2/8 [00:02<00:06,  1.02s/it]Multi-thread loading shards:  38% Completed | 3/8 [00:03<00:05,  1.09s/it]Multi-thread loading shards:  50% Completed | 4/8 [00:04<00:04,  1.15s/it]Multi-thread loading shards:  62% Completed | 5/8 [00:05<00:03,  1.18s/it]Multi-thread loading shards:  75% Completed | 6/8 [00:06<00:02,  1.18s/it]Multi-thread loading shards:  88% Completed | 7/8 [00:08<00:01,  1.18s/it]Multi-thread loading shards: 100% Completed | 8/8 [00:08<00:00,  1.01s/it]Multi-thread loading shards: 100% Completed | 8/8 [00:08<00:00,  1.09s/it]
+  0%|          | 0/36 [00:00<?, ?it/s]Capturing batches (bs=256 avail_mem=6.65 GB):   0%|          | 0/36 [00:00<?, ?it/s]2026-10-22 19:55:26,329 - CUTE_DSL - WARNING - [handle_import_error] - Unexpected error during package walk: cutlass.cute.experimental
+[CACHE-SIZE] cached=-1 kv_used=4 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=15841 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=15844 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=15982 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=16941 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=25133 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=33325 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=41517 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=49709 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=57901 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=66093 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=74285 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=82477 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=90669 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=98861 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=102438 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=102576 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=103086 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=48556 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=56748 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=64940 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=73132 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=81324 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=89516 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=97708 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=105900 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=114092 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=117705 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=112424 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=65349 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=72585 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=72588 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=84844 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=93036 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=101228 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=106418 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=106488 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=106571 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=109828 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=118020 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=126212 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=134404 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=142596 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=150788 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=157183 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=157228 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=146476 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=154668 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=162860 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=168585 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=168690 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=118701 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=135090 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=143282 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=151474 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=159666 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=167858 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=174284 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=174326 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=150708 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=114082 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=126864 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=134219 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=134226 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=134521 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=142713 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=150905 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=159097 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=167289 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=175481 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=180142 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=176770 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=184190 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=184205 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=184384 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=163007 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=171199 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=179391 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=187583 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=192449 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=175710 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=171368 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=144726 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=157915 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=165687 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=165694 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=164022 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=172214 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=180406 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=188598 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=196790 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=204982 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=213174 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=221366 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=226781 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=214683 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=222875 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=231067 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=234830 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=235085 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=235209 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=202720 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=210912 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=219104 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=227296 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=232685 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=220399 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=228591 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=231984 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=232204 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=192892 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=192265 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=200457 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=204915 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=205034 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=218343 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=221610 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=212291 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=220483 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=228675 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=234278 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=234386 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=233486 pool=236416 rss_mb=5388
+[CACHE-SIZE] cached=-1 kv_used=236403 pool=236416 rss_mb=5388

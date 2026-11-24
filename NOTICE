@@ -1,0 +1,9 @@
+InfixCache
+Copyright 2026 The InfixCache authors
+
+This product is a modified version of SGLang (https://github.com/sgl-project/sglang),
+Copyright 2023-2026 SGLang Team, licensed under the Apache License, Version 2.0.
+
+Changes from SGLang: the KV cache tree in python/sglang/srt/mem_cache/ (DAG-extended radix
+tree, content index, splicing and repair), scheduler and attention-path changes that support
+it, and the benchmark and artifact scripts under benchmark/.

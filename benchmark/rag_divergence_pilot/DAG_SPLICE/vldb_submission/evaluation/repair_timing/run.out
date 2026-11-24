@@ -1,0 +1,67 @@
+20:53:00 start llama3 best try 1
+20:54:20 end llama3 best 1
+20:54:20 start llama3 epic_normal try 1
+20:54:59 end llama3 epic_normal 1
+20:54:59 start llama3 epic_kvlink-15 try 1
+20:56:01 end llama3 epic_kvlink-15 1
+20:56:01 start llama3 epic_cacheblend-15 try 1
+20:57:01 end llama3 epic_cacheblend-15 1
+20:57:01 start mistral best try 1
+20:58:14 end mistral best 1
+20:58:14 start mistral epic_normal try 1
+20:58:52 end mistral epic_normal 1
+20:58:52 start mistral epic_kvlink-15 try 1
+20:59:43 end mistral epic_kvlink-15 1
+20:59:43 start mistral epic_cacheblend-15 try 1
+21:00:41 end mistral epic_cacheblend-15 1
+Repair-mechanism cost per request, MuSiQue, mixed layout, shuffled order, N=128 C=16, GPU 1.
+
+## Llama-3-8B-Instruct
+
+InfixCache arm best: recompute 54.4% of reused tokens, TTFT 0.251 s (wave 2)
+
+| Section | ms/req |
+|---|---|
+| cache.insert_finished | 0.516 |
+| cache.insert_unfinished | 0.602 |
+| cache.match_prefix | 0.133 |
+| splice.find_gaps | 0.945 |
+| splice.fold | 0.250 |
+| splice.score_partition | 0.227 |
+| splice.walk_plan | 0.047 |
+| **hot path total** | **2.719** |
+
+EPIC full prefill: 78.09 ms/req, 80.3 us/token
+
+| EPIC arm | fwd tokens/req | plan ms | install ms (H2D+gather) | select ms | fused prefill ms | fused excess ms | mechanism total ms | TTFT s (wave 2) |
+|---|---|---|---|---|---|---|---|---|
+| kvlinktok-2 | missing |
+| kvlinktok-16 | missing |
+| kvlink-15 | 182 | 0.030 | 5.52 | - | 52.53 | 37.93 | 43.47 | 0.460 |
+| cacheblend-15 | 177 | 0.001 | 5.45 | 4.86 | 47.95 | 33.72 | 39.17 | 0.261 |
+
+## Mistral-7B-Instruct-v0.3
+
+InfixCache arm best: recompute 52.4% of reused tokens, TTFT 0.390 s (wave 2)
+
+| Section | ms/req |
+|---|---|
+| cache.insert_finished | 0.641 |
+| cache.insert_unfinished | 0.719 |
+| cache.match_prefix | 0.133 |
+| splice.find_gaps | 1.398 |
+| splice.fold | 0.172 |
+| splice.score_partition | 0.258 |
+| splice.walk_plan | 0.047 |
+| **hot path total** | **3.367** |
+
+EPIC full prefill: 89.81 ms/req, 79.4 us/token
+
+| EPIC arm | fwd tokens/req | plan ms | install ms (H2D+gather) | select ms | fused prefill ms | fused excess ms | mechanism total ms | TTFT s (wave 2) |
+|---|---|---|---|---|---|---|---|---|
+| kvlinktok-2 | missing |
+| kvlinktok-16 | missing |
+| kvlink-15 | 213 | 0.026 | 6.35 | - | 45.80 | 28.90 | 35.28 | 0.124 |
+| cacheblend-15 | 208 | 0.001 | 6.38 | 5.67 | 57.43 | 40.91 | 47.29 | 0.152 |
+
+REPAIR_TIMING_DONE

@@ -1,0 +1,3 @@
+Using the latest cached version of the dataset since dgslibisey/MuSiQue couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /workspace/hf_cache/datasets/dgslibisey___mu_si_que/default/0.0.0/c8f4f8c9465fb69d31a8eae894c3fd509c4ca321 (last modified on Mon Oct 19 15:19:15 2026).
+[WORKLOAD] dataset=musique requests=128 groups=32 group=4 own_distractors=2 question_first=0 paragraphs=459 shared_paragraphs=231

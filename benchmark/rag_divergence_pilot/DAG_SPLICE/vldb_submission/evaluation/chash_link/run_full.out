@@ -1,0 +1,13 @@
+17:45:13 start Meta-Llama-3-8B-Instruct s4 chash_link try 1
+17:47:08 end Meta-Llama-3-8B-Instruct s4 chash_link 1
+17:47:08 start Meta-Llama-3-8B-Instruct s7 chash_link try 1
+17:49:05 end Meta-Llama-3-8B-Instruct s7 chash_link 1
+17:49:05 start Qwen2.5-14B-Instruct s1 chash_link try 1
+17:52:07 end Qwen2.5-14B-Instruct s1 chash_link 1
+17:52:07 start Qwen2.5-14B-Instruct s2 chash_link try 1
+17:55:01 end Qwen2.5-14B-Instruct s2 chash_link 1
+17:55:02 start Mistral-7B-Instruct-v0.3 s1 chash_link try 1
+17:56:47 end Mistral-7B-Instruct-v0.3 s1 chash_link 1
+17:56:47 start Mistral-7B-Instruct-v0.3 s2 chash_link try 1
+17:58:30 end Mistral-7B-Instruct-v0.3 s2 chash_link 1
+CHASH_LINK_DONE

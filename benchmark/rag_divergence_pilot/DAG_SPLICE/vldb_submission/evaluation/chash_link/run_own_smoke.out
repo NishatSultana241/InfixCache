@@ -1,0 +1,5 @@
+18:36:11 start Meta-Llama-3-8B-Instruct s0 chash_own try 1
+18:38:04 end Meta-Llama-3-8B-Instruct s0 chash_own 1
+18:38:04 start Qwen2.5-14B-Instruct s0 chash_own try 1
+18:40:55 end Qwen2.5-14B-Instruct s0 chash_own 1
+CHASH_OWN_DONE

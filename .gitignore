@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+# artifact run state and path-substituted script copies
+benchmark/rag_divergence_pilot/DAG_SPLICE/artifact/logs/
+benchmark/rag_divergence_pilot/DAG_SPLICE/artifact/smoke/
+.*.artifact.sh
+# downloaded data
+benchmark/rag_divergence_pilot/DAG_SPLICE/data/
+benchmark/agentic/.gpu_locks/

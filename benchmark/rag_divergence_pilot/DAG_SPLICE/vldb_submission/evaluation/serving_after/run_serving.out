@@ -1,0 +1,158 @@
+15:01:16 start server Meta-Llama-3-8B-Instruct best gpu0
+15:02:37 run Meta-Llama-3-8B-Instruct best musique rate 2
+15:06:09 done Meta-Llama-3-8B-Instruct best musique rate 2
+15:06:09 run Meta-Llama-3-8B-Instruct best musique rate 4
+15:08:02 done Meta-Llama-3-8B-Instruct best musique rate 4
+15:08:02 run Meta-Llama-3-8B-Instruct best musique rate 8
+15:09:05 done Meta-Llama-3-8B-Instruct best musique rate 8
+15:09:05 run Meta-Llama-3-8B-Instruct best qmsum rate 2
+15:12:40 done Meta-Llama-3-8B-Instruct best qmsum rate 2
+15:12:40 run Meta-Llama-3-8B-Instruct best qmsum rate 4
+15:14:35 done Meta-Llama-3-8B-Instruct best qmsum rate 4
+15:14:35 run Meta-Llama-3-8B-Instruct best qmsum rate 8
+15:15:46 done Meta-Llama-3-8B-Instruct best qmsum rate 8
+15:15:46 run Meta-Llama-3-8B-Instruct best qmsum rate 16
+15:16:59 done Meta-Llama-3-8B-Instruct best qmsum rate 16
+run_serving.sh: line 52: 2657723 Killed                  CUDA_VISIBLE_DEVICES=$GPU setsid $SG/python $HERE/serve_sglang.py $arm $model $PORT $HERE/$name/${arm}_splice_dump.jsonl > $log 2>&1 < /dev/null
+15:17:04 start server Meta-Llama-3-8B-Instruct e gpu0
+15:18:25 run Meta-Llama-3-8B-Instruct e musique rate 2
+15:21:58 done Meta-Llama-3-8B-Instruct e musique rate 2
+15:21:58 run Meta-Llama-3-8B-Instruct e musique rate 4
+15:23:51 done Meta-Llama-3-8B-Instruct e musique rate 4
+15:23:51 run Meta-Llama-3-8B-Instruct e musique rate 8
+15:24:54 done Meta-Llama-3-8B-Instruct e musique rate 8
+15:24:54 run Meta-Llama-3-8B-Instruct e musique rate 16
+15:25:33 done Meta-Llama-3-8B-Instruct e musique rate 16
+15:25:33 run Meta-Llama-3-8B-Instruct e qmsum rate 2
+15:29:09 done Meta-Llama-3-8B-Instruct e qmsum rate 2
+15:29:09 run Meta-Llama-3-8B-Instruct e qmsum rate 4
+15:31:04 done Meta-Llama-3-8B-Instruct e qmsum rate 4
+15:31:04 run Meta-Llama-3-8B-Instruct e qmsum rate 8
+15:32:28 done Meta-Llama-3-8B-Instruct e qmsum rate 8
+15:32:28 run Meta-Llama-3-8B-Instruct e qmsum rate 16
+15:33:51 done Meta-Llama-3-8B-Instruct e qmsum rate 16
+run_serving.sh: line 52: 2676064 Killed                  CUDA_VISIBLE_DEVICES=$GPU setsid $SG/python $HERE/serve_sglang.py $arm $model $PORT $HERE/$name/${arm}_splice_dump.jsonl > $log 2>&1 < /dev/null
+15:33:56 start server Meta-Llama-3-8B-Instruct vllm_pc gpu0
+15:36:26 run Meta-Llama-3-8B-Instruct vllm_pc musique rate 2
+15:40:02 done Meta-Llama-3-8B-Instruct vllm_pc musique rate 2
+15:40:02 run Meta-Llama-3-8B-Instruct vllm_pc musique rate 4
+15:41:55 done Meta-Llama-3-8B-Instruct vllm_pc musique rate 4
+15:41:55 run Meta-Llama-3-8B-Instruct vllm_pc musique rate 8
+15:42:58 done Meta-Llama-3-8B-Instruct vllm_pc musique rate 8
+15:42:58 run Meta-Llama-3-8B-Instruct vllm_pc musique rate 16
+15:43:39 done Meta-Llama-3-8B-Instruct vllm_pc musique rate 16
+15:43:39 run Meta-Llama-3-8B-Instruct vllm_pc qmsum rate 2
+15:47:16 done Meta-Llama-3-8B-Instruct vllm_pc qmsum rate 2
+15:47:16 run Meta-Llama-3-8B-Instruct vllm_pc qmsum rate 4
+15:49:13 done Meta-Llama-3-8B-Instruct vllm_pc qmsum rate 4
+15:49:13 run Meta-Llama-3-8B-Instruct vllm_pc qmsum rate 8
+15:50:40 done Meta-Llama-3-8B-Instruct vllm_pc qmsum rate 8
+15:50:40 run Meta-Llama-3-8B-Instruct vllm_pc qmsum rate 16
+15:52:08 done Meta-Llama-3-8B-Instruct vllm_pc qmsum rate 16
+15:52:13 start server Qwen3-8B best gpu0
+15:53:24 run Qwen3-8B best musique rate 2
+15:56:55 done Qwen3-8B best musique rate 2
+15:56:55 run Qwen3-8B best musique rate 4
+15:58:48 done Qwen3-8B best musique rate 4
+15:58:48 run Qwen3-8B best musique rate 8
+15:59:50 done Qwen3-8B best musique rate 8
+15:59:50 run Qwen3-8B best musique rate 16
+16:00:28 done Qwen3-8B best musique rate 16
+16:00:28 run Qwen3-8B best qmsum rate 2
+16:04:01 done Qwen3-8B best qmsum rate 2
+16:04:01 run Qwen3-8B best qmsum rate 4
+16:05:56 done Qwen3-8B best qmsum rate 4
+16:05:56 run Qwen3-8B best qmsum rate 8
+16:07:08 done Qwen3-8B best qmsum rate 8
+16:07:08 run Qwen3-8B best qmsum rate 16
+16:08:19 done Qwen3-8B best qmsum rate 16
+run_serving.sh: line 52: 2719437 Killed                  CUDA_VISIBLE_DEVICES=$GPU setsid $SG/python $HERE/serve_sglang.py $arm $model $PORT $HERE/$name/${arm}_splice_dump.jsonl > $log 2>&1 < /dev/null
+16:08:24 start server Qwen3-8B e gpu0
+16:09:45 run Qwen3-8B e musique rate 2
+16:13:17 done Qwen3-8B e musique rate 2
+16:13:17 run Qwen3-8B e musique rate 4
+16:15:10 done Qwen3-8B e musique rate 4
+16:15:10 run Qwen3-8B e musique rate 8
+16:16:12 done Qwen3-8B e musique rate 8
+16:16:12 run Qwen3-8B e musique rate 16
+16:16:52 done Qwen3-8B e musique rate 16
+16:16:52 run Qwen3-8B e qmsum rate 2
+16:20:26 done Qwen3-8B e qmsum rate 2
+16:20:26 run Qwen3-8B e qmsum rate 4
+16:22:21 done Qwen3-8B e qmsum rate 4
+16:22:21 run Qwen3-8B e qmsum rate 8
+16:23:45 done Qwen3-8B e qmsum rate 8
+16:23:45 run Qwen3-8B e qmsum rate 16
+16:25:08 done Qwen3-8B e qmsum rate 16
+run_serving.sh: line 52: 2738429 Killed                  CUDA_VISIBLE_DEVICES=$GPU setsid $SG/python $HERE/serve_sglang.py $arm $model $PORT $HERE/$name/${arm}_splice_dump.jsonl > $log 2>&1 < /dev/null
+16:25:14 start server Qwen3-8B vllm_pc gpu0
+16:26:34 run Qwen3-8B vllm_pc musique rate 2
+16:30:09 done Qwen3-8B vllm_pc musique rate 2
+16:30:09 run Qwen3-8B vllm_pc musique rate 4
+16:32:01 done Qwen3-8B vllm_pc musique rate 4
+16:32:01 run Qwen3-8B vllm_pc musique rate 8
+16:33:04 done Qwen3-8B vllm_pc musique rate 8
+16:33:04 run Qwen3-8B vllm_pc musique rate 16
+16:33:45 done Qwen3-8B vllm_pc musique rate 16
+16:33:45 run Qwen3-8B vllm_pc qmsum rate 2
+16:37:20 done Qwen3-8B vllm_pc qmsum rate 2
+16:37:20 run Qwen3-8B vllm_pc qmsum rate 4
+16:39:15 done Qwen3-8B vllm_pc qmsum rate 4
+16:39:15 run Qwen3-8B vllm_pc qmsum rate 8
+16:40:43 done Qwen3-8B vllm_pc qmsum rate 8
+16:40:43 run Qwen3-8B vllm_pc qmsum rate 16
+16:42:11 done Qwen3-8B vllm_pc qmsum rate 16
+16:42:16 start server Qwen2.5-32B-Instruct best gpu0
+16:44:47 run Qwen2.5-32B-Instruct best musique rate 2
+16:48:22 done Qwen2.5-32B-Instruct best musique rate 2
+16:48:22 run Qwen2.5-32B-Instruct best musique rate 4
+16:50:21 done Qwen2.5-32B-Instruct best musique rate 4
+16:50:21 run Qwen2.5-32B-Instruct best musique rate 8
+16:52:23 done Qwen2.5-32B-Instruct best musique rate 8
+16:52:23 run Qwen2.5-32B-Instruct best musique rate 16
+16:54:24 done Qwen2.5-32B-Instruct best musique rate 16
+16:54:24 run Qwen2.5-32B-Instruct best qmsum rate 2
+run_serving.sh: line 73: 2779814 Killed                  CUDA_VISIBLE_DEVICES=$GPU setsid $SG/python $HERE/serve_sglang.py $arm $model $PORT $HERE/$name/${arm}_splice_dump.jsonl > $log 2>&1 < /dev/null
+16:57:57 RUN FAILED Qwen2.5-32B-Instruct best qmsum rate 2 (see .out)
+16:57:57 run Qwen2.5-32B-Instruct best qmsum rate 4
+16:59:05 RUN FAILED Qwen2.5-32B-Instruct best qmsum rate 4 (see .out)
+16:59:05 run Qwen2.5-32B-Instruct best qmsum rate 8
+17:00:14 RUN FAILED Qwen2.5-32B-Instruct best qmsum rate 8 (see .out)
+17:00:14 run Qwen2.5-32B-Instruct best qmsum rate 16
+17:01:22 RUN FAILED Qwen2.5-32B-Instruct best qmsum rate 16 (see .out)
+17:01:27 start server Qwen2.5-32B-Instruct e gpu0
+17:03:58 run Qwen2.5-32B-Instruct e musique rate 2
+17:07:33 done Qwen2.5-32B-Instruct e musique rate 2
+17:07:33 run Qwen2.5-32B-Instruct e musique rate 4
+17:09:57 done Qwen2.5-32B-Instruct e musique rate 4
+17:09:57 run Qwen2.5-32B-Instruct e musique rate 8
+17:12:21 done Qwen2.5-32B-Instruct e musique rate 8
+17:12:21 run Qwen2.5-32B-Instruct e musique rate 16
+17:14:43 done Qwen2.5-32B-Instruct e musique rate 16
+17:14:43 run Qwen2.5-32B-Instruct e qmsum rate 2
+17:22:25 done Qwen2.5-32B-Instruct e qmsum rate 2
+17:22:25 run Qwen2.5-32B-Instruct e qmsum rate 4
+17:30:04 done Qwen2.5-32B-Instruct e qmsum rate 4
+17:30:04 run Qwen2.5-32B-Instruct e qmsum rate 8
+17:37:43 done Qwen2.5-32B-Instruct e qmsum rate 8
+17:37:43 run Qwen2.5-32B-Instruct e qmsum rate 16
+17:45:22 done Qwen2.5-32B-Instruct e qmsum rate 16
+run_serving.sh: line 52: 2804164 Killed                  CUDA_VISIBLE_DEVICES=$GPU setsid $SG/python $HERE/serve_sglang.py $arm $model $PORT $HERE/$name/${arm}_splice_dump.jsonl > $log 2>&1 < /dev/null
+17:45:27 start server Qwen2.5-32B-Instruct vllm_pc gpu0
+17:47:07 run Qwen2.5-32B-Instruct vllm_pc musique rate 2
+17:50:46 done Qwen2.5-32B-Instruct vllm_pc musique rate 2
+17:50:47 run Qwen2.5-32B-Instruct vllm_pc musique rate 4
+17:53:12 done Qwen2.5-32B-Instruct vllm_pc musique rate 4
+17:53:12 run Qwen2.5-32B-Instruct vllm_pc musique rate 8
+17:55:36 done Qwen2.5-32B-Instruct vllm_pc musique rate 8
+17:55:36 run Qwen2.5-32B-Instruct vllm_pc musique rate 16
+17:58:02 done Qwen2.5-32B-Instruct vllm_pc musique rate 16
+17:58:02 run Qwen2.5-32B-Instruct vllm_pc qmsum rate 2
+18:05:47 done Qwen2.5-32B-Instruct vllm_pc qmsum rate 2
+18:05:47 run Qwen2.5-32B-Instruct vllm_pc qmsum rate 4
+18:13:32 done Qwen2.5-32B-Instruct vllm_pc qmsum rate 4
+18:13:32 run Qwen2.5-32B-Instruct vllm_pc qmsum rate 8
+18:21:17 done Qwen2.5-32B-Instruct vllm_pc qmsum rate 8
+18:21:17 run Qwen2.5-32B-Instruct vllm_pc qmsum rate 16
+18:29:02 done Qwen2.5-32B-Instruct vllm_pc qmsum rate 16
+SERVING_DONE

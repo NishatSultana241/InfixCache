@@ -1,0 +1,25 @@
+18:45:11 start s0 best_chash try 1
+18:45:11 start s0 best try 1
+18:46:57 end s0 best 1
+18:46:57 start s0 best_old try 1
+18:47:17 end s0 best_chash 1
+18:47:17 start s0 base try 1
+18:49:05 end s0 best_old 1
+18:49:05 start s4 best try 1
+18:49:20 end s0 base 1
+18:49:20 start s4 best_chash try 1
+18:50:51 end s4 best 1
+18:50:51 start s4 best_old try 1
+18:51:23 end s4 best_chash 1
+18:51:23 start s4 base try 1
+18:53:01 end s4 best_old 1
+18:53:01 start s7 best try 1
+18:53:25 end s4 base 1
+18:53:26 start s7 best_chash try 1
+18:54:49 end s7 best 1
+18:54:49 start s7 best_old try 1
+18:55:34 end s7 best_chash 1
+18:55:34 start s7 base try 1
+18:56:59 end s7 best_old 1
+18:57:36 end s7 base 1
+OVERHEAD_DONE

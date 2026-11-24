@@ -1,0 +1,48 @@
+benchmark_args=Namespace(backend='vllm', base_url=None, host='127.0.0.1', port=31000, ready_check_timeout_sec=60, dataset_name='custom', dataset_path='/workspace/InfixCache/benchmark/rag_divergence_pilot/DAG_SPLICE/vldb_submission/evaluation/serving_after/prompts/Qwen2.5-32B-Instruct_musique.jsonl', model='Qwen/Qwen2.5-32B-Instruct', served_model_name=None, tokenizer=None, num_prompts=384, sharegpt_output_len=48, sharegpt_context_len=None, random_input_len=1024, random_output_len=1024, random_range_ratio=0.0, image_count=1, image_resolution='1080p', random_image_count=False, image_format='jpeg', image_content='random', request_rate=16.0, duration=None, use_trace_timestamps=False, max_concurrency=64, output_file='/workspace/InfixCache/benchmark/rag_divergence_pilot/DAG_SPLICE/vldb_submission/evaluation/serving_after/Qwen2.5-32B-Instruct/vllm_pc_musique_r16.jsonl', output_details=False, print_requests=False, disable_tqdm=False, disable_stream=False, return_logprob=False, top_logprobs_num=0, token_ids_logprob=None, logprob_start_len=-1, return_routed_experts=False, seed=1, disable_ignore_eos=False, extra_request_body=None, apply_chat_template=False, profile=False, plot_throughput=False, profile_activities=['CPU', 'GPU'], profile_start_step=None, profile_steps=None, profile_num_steps=None, profile_by_stage=False, profile_stages=None, profile_output_dir=None, profile_prefix=None, lora_name=None, lora_request_distribution='uniform', lora_zipf_alpha=1.5, prompt_suffix='', pd_separated=False, profile_prefill_url=None, profile_decode_url=None, flush_cache=False, warmup_requests=1, tokenize_prompt=False, gsp_num_groups=64, gsp_prompts_per_group=16, gsp_system_prompt_len=2048, gsp_question_len=128, gsp_output_len=256, gsp_range_ratio=1.0, gsp_fast_prepare=False, gsp_send_routing_key=False, gsp_num_turns=1, gsp_ordered=False, mooncake_slowdown_factor=1.0, mooncake_num_rounds=1, mooncake_workload='conversation', fake_prefill=False, tag=None, header=None)
+Waiting up to 60s for http://127.0.0.1:31000/v1/models to become ready...
+Server ready in 0.0s.
+Namespace(backend='vllm', base_url=None, host='127.0.0.1', port=31000, ready_check_timeout_sec=60, dataset_name='custom', dataset_path='/workspace/InfixCache/benchmark/rag_divergence_pilot/DAG_SPLICE/vldb_submission/evaluation/serving_after/prompts/Qwen2.5-32B-Instruct_musique.jsonl', model='Qwen/Qwen2.5-32B-Instruct', served_model_name=None, tokenizer=None, num_prompts=384, sharegpt_output_len=48, sharegpt_context_len=None, random_input_len=1024, random_output_len=1024, random_range_ratio=0.0, image_count=1, image_resolution='1080p', random_image_count=False, image_format='jpeg', image_content='random', request_rate=16.0, duration=None, use_trace_timestamps=False, max_concurrency=64, output_file='/workspace/InfixCache/benchmark/rag_divergence_pilot/DAG_SPLICE/vldb_submission/evaluation/serving_after/Qwen2.5-32B-Instruct/vllm_pc_musique_r16.jsonl', output_details=False, print_requests=False, disable_tqdm=False, disable_stream=False, return_logprob=False, top_logprobs_num=0, token_ids_logprob=None, logprob_start_len=-1, return_routed_experts=False, seed=1, disable_ignore_eos=False, extra_request_body=None, apply_chat_template=False, profile=False, plot_throughput=False, profile_activities=['CPU', 'GPU'], profile_start_step=None, profile_steps=None, profile_num_steps=None, profile_by_stage=False, profile_stages=None, profile_output_dir=None, profile_prefix=None, lora_name=None, lora_request_distribution='uniform', lora_zipf_alpha=1.5, prompt_suffix='', pd_separated=False, profile_prefill_url=None, profile_decode_url=None, flush_cache=False, warmup_requests=1, tokenize_prompt=False, gsp_num_groups=64, gsp_prompts_per_group=16, gsp_system_prompt_len=2048, gsp_question_len=128, gsp_output_len=256, gsp_range_ratio=1.0, gsp_fast_prepare=False, gsp_send_routing_key=False, gsp_num_turns=1, gsp_ordered=False, mooncake_slowdown_factor=1.0, mooncake_num_rounds=1, mooncake_workload='conversation', fake_prefill=False, tag=None, header=None)
+
+#Input tokens: 389396
+#Output tokens: 18432
+Starting warmup with 1 sequences...
+Warmup completed with 1 sequences. Starting main benchmark run...
+  0%|          | 0/384 [00:00<?, ?it/s]  0%|          | 1/384 [00:13<1:27:25, 13.70s/it]  1%|          | 3/384 [00:14<24:01,  3.78s/it]    4%|▍         | 15/384 [00:16<04:13,  1.46it/s]  6%|▌         | 23/384 [00:17<02:34,  2.33it/s]  8%|▊         | 31/384 [00:20<02:14,  2.63it/s] 11%|█         | 41/384 [00:25<02:40,  2.14it/s] 11%|█         | 42/384 [00:27<02:57,  1.93it/s] 11%|█         | 43/384 [00:27<02:57,  1.92it/s] 14%|█▍        | 54/384 [00:30<01:57,  2.81it/s] 16%|█▌        | 62/384 [00:31<01:24,  3.80it/s] 18%|█▊        | 71/384 [00:33<01:23,  3.76it/s] 21%|██        | 80/384 [00:35<01:19,  3.81it/s] 21%|██▏       | 82/384 [00:39<02:11,  2.29it/s] 22%|██▏       | 83/384 [00:41<02:33,  1.96it/s] 24%|██▍       | 94/384 [00:43<01:38,  2.95it/s] 27%|██▋       | 103/384 [00:44<01:11,  3.91it/s] 29%|██▉       | 112/384 [00:46<01:10,  3.86it/s] 32%|███▏      | 122/384 [00:49<01:06,  3.94it/s] 32%|███▏      | 123/384 [00:54<02:05,  2.08it/s] 32%|███▏      | 124/384 [00:55<02:12,  1.96it/s] 35%|███▍      | 134/384 [00:56<01:25,  2.91it/s] 37%|███▋      | 143/384 [00:57<01:01,  3.92it/s] 40%|███▉      | 152/384 [01:00<01:00,  3.84it/s] 42%|████▏     | 160/384 [01:02<01:01,  3.65it/s] 42%|████▏     | 163/384 [01:07<01:38,  2.25it/s] 43%|████▎     | 164/384 [01:08<01:54,  1.93it/s] 45%|████▍     | 172/384 [01:10<01:21,  2.59it/s] 47%|████▋     | 180/384 [01:11<00:57,  3.53it/s] 49%|████▉     | 188/384 [01:13<00:57,  3.43it/s] 52%|█████▏    | 198/384 [01:16<00:50,  3.67it/s] 52%|█████▏    | 201/384 [01:21<01:28,  2.06it/s] 53%|█████▎    | 202/384 [01:22<01:30,  2.00it/s] 55%|█████▍    | 210/384 [01:23<01:03,  2.73it/s] 57%|█████▋    | 218/384 [01:24<00:43,  3.83it/s] 59%|█████▉    | 227/384 [01:26<00:41,  3.78it/s] 61%|██████    | 235/384 [01:29<00:41,  3.61it/s] 62%|██████▎   | 240/384 [01:33<01:00,  2.38it/s] 63%|██████▎   | 241/384 [01:35<01:13,  1.95it/s] 64%|██████▍   | 247/384 [01:36<00:55,  2.45it/s] 66%|██████▋   | 255/384 [01:37<00:35,  3.65it/s] 69%|██████▉   | 265/384 [01:39<00:31,  3.83it/s] 71%|███████▏  | 274/384 [01:42<00:29,  3.79it/s] 73%|███████▎  | 279/384 [01:46<00:41,  2.52it/s] 73%|███████▎  | 280/384 [01:48<00:49,  2.11it/s] 73%|███████▎  | 281/384 [01:49<00:51,  2.00it/s] 75%|███████▍  | 287/384 [01:50<00:35,  2.70it/s] 77%|███████▋  | 296/384 [01:50<00:19,  4.53it/s] 79%|███████▉  | 305/384 [01:53<00:19,  4.15it/s] 82%|████████▏ | 314/384 [01:55<00:17,  3.98it/s] 83%|████████▎ | 319/384 [02:01<00:29,  2.22it/s] 83%|████████▎ | 320/384 [02:02<00:32,  1.98it/s] 84%|████████▍ | 324/384 [02:03<00:26,  2.25it/s] 86%|████████▋ | 332/384 [02:03<00:14,  3.66it/s] 89%|████████▉ | 343/384 [02:06<00:10,  4.01it/s] 92%|█████████▏| 354/384 [02:08<00:07,  4.20it/s] 94%|█████████▍| 360/384 [02:09<00:04,  4.89it/s] 94%|█████████▍| 361/384 [02:11<00:06,  3.54it/s] 94%|█████████▍| 362/384 [02:11<00:06,  3.43it/s] 95%|█████████▌| 366/384 [02:11<00:03,  4.64it/s]100%|██████████| 384/384 [02:11<00:00,  2.92it/s]
+
+============ Serving Benchmark Result ============
+Backend:                                 vllm      
+Traffic request rate:                    16.0      
+Max request concurrency:                 64        
+Successful requests:                     384       
+Benchmark duration (s):                  131.66    
+Total input tokens:                      389396    
+Total input text tokens:                 389396    
+Total generated tokens:                  18432     
+Total generated tokens (retokenized):    18342     
+Request throughput (req/s):              2.92      
+Input token throughput (tok/s):          2957.68   
+Output token throughput (tok/s):         140.00    
+Peak output token throughput (tok/s):    776.00    
+Peak concurrent requests:                82        
+Total token throughput (tok/s):          3097.68   
+Concurrency:                             61.22     
+----------------End-to-End Latency----------------
+Mean E2E Latency (ms):                   20989.12  
+Median E2E Latency (ms):                 21358.04  
+P90 E2E Latency (ms):                    25382.03  
+P99 E2E Latency (ms):                    27211.89  
+---------------Time to First Token----------------
+Mean TTFT (ms):                          11546.10  
+Median TTFT (ms):                        12645.16  
+P99 TTFT (ms):                           17002.03  
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          200.92    
+Median TPOT (ms):                        191.92    
+P99 TPOT (ms):                           306.71    
+---------------Inter-Token Latency----------------
+Mean ITL (ms):                           201.77    
+Median ITL (ms):                         54.08     
+P95 ITL (ms):                            1526.01   
+P99 ITL (ms):                            2434.17   
+Max ITL (ms):                            4852.50   
+==================================================

@@ -1,0 +1,32 @@
+[WORKLOAD] dataset=lb_2wikimqa requests=132 groups=22 group=6 own_distractors=2 question_first=0 paragraphs=550 shared_paragraphs=337
+Multi-thread loading shards:   0% Completed | 0/3 [00:00<?, ?it/s]Multi-thread loading shards:  33% Completed | 1/3 [00:00<00:01,  1.04it/s]Multi-thread loading shards:  67% Completed | 2/3 [00:02<00:01,  1.04s/it]Multi-thread loading shards: 100% Completed | 3/3 [00:03<00:00,  1.01s/it]Multi-thread loading shards: 100% Completed | 3/3 [00:03<00:00,  1.01s/it]
+  0%|          | 0/36 [00:00<?, ?it/s]Capturing batches (bs=256 avail_mem=6.84 GB):   0%|          | 0/36 [00:00<?, ?it/s]2026-10-22 19:35:14,059 - CUTE_DSL - WARNING - [handle_import_error] - Unexpected error during package walk: cutlass.cute.experimental
+[CACHE-SIZE] cached=-1 kv_used=5 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=24576 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=40960 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=57344 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=73728 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=90112 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=106496 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=122880 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=139264 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=155648 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=172032 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=188416 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=204800 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=221184 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=237568 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=253952 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=270336 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=286720 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=303104 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=319488 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=335872 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=352256 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=368640 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=385024 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=401408 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=417792 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=434176 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=450560 pool=469791 rss_mb=6261
+[CACHE-SIZE] cached=-1 kv_used=466944 pool=469791 rss_mb=6261

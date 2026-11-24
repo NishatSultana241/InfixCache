@@ -1,0 +1,5 @@
+.git
+**/__pycache__
+benchmark/rag_divergence_pilot/DAG_SPLICE/data
+benchmark/rag_divergence_pilot/DAG_SPLICE/artifact/logs
+benchmark/rag_divergence_pilot/DAG_SPLICE/artifact/smoke
